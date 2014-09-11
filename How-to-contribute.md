@@ -1,4 +1,4 @@
-Any comments and/or ideas are welcomed.
+_Any comments and/or ideas are welcomed._
 
 # Project Structure
 This project is a fork from the Canadenys project [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access). People can contribute to this project by using the GitHub Pull Requests.
