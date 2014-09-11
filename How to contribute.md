@@ -22,4 +22,4 @@ git cherry-pick <SHA hash of commit 1>
 git cherry-pick <SHA hash of commit 2>
 git push origin mynewcontribution
 ```
-Here, we have isolated the commits we want to share in a branch named _mynewcontribution_. We will simply use that branch to vcerate a Pull Request to the liger-data-access project.
+Here, we have isolated the commits we want to share in a branch named _mynewcontribution_. We will simply use that branch to create a Pull Request to the liger-data-access project.
