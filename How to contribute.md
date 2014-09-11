@@ -13,6 +13,7 @@ Since we only want to bring back the changes that are not Canadensys specific to
 ## Add a remote repository pointing to liger-data-access
 ```bash
 git remote add liger-origin git@github.com:WingLongitude/liger-data-access.git
+git remote update
 ```
 
 ## Checkout the most recent version of the `dev` branch
