@@ -14,3 +14,4 @@
  * search method(s)
   * Allow to search and retrieve models
   * If the number of returned results can be large, implements a `searchIterator` function
+ * delete method(s)
