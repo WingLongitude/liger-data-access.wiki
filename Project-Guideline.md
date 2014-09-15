@@ -8,7 +8,7 @@
 * If a table contains a column pointing to another table, the name of this column should start with the name of the target table.
 
 ## Migration scripts
-(Migrations scripts)[https://github.com/WingLongitude/liger-data-access/tree/master/script/migrations] are SQL files that allow to update the database schema to a more recent version. Those scripts need to be executed manually and may contains comments for additional informations.
+[Migrations scripts](https://github.com/WingLongitude/liger-data-access/tree/master/script/migrations) are SQL files that allow to update the database schema to a more recent version. Those scripts need to be executed manually and may contains comments for additional informations.
 
 # DAO
  * load method(s)
