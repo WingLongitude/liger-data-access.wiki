@@ -2,6 +2,11 @@ Procedure to release new version of liger-data-access artifact
 
 _Procedure still in testing/learning_
 
+Checklist
+* Ensure everybody has committed their files targeted to be include in this release
+* Ensure database migration scripts are up-to-date (if required)
+* Ensure HISTORY.md is up-to-date with human readable information on the new release
+
 1. Checkout 'master' branch
 1. Merge 'dev' branch into 'master'
 1. Push to GitHub
