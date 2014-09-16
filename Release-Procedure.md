@@ -12,4 +12,4 @@ _Procedure still in testing/learning_
 mvn release:prepare
 mvn release:perform
 ```
-1. Then, you must 'promote' artifacts on bintray.com to make them public
+Then, you must 'promote' artifacts on [bintray.com](https://bintray.com/winglongitude/maven/liger-data-access/) to make them public.
