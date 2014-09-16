@@ -22,6 +22,7 @@ Then, you must 'promote' artifacts on [bintray.com](https://bintray.com/winglong
 
 ## Prepare for next development iteration
 The Maven release-plugin will update the version in the `pom.xml` file on 'master'. We need to merge it back to our 'dev' branch.
+
 1. Checkout 'dev' branch
 1. Merge 'master' branch into 'dev'
 1. Push to GitHub
