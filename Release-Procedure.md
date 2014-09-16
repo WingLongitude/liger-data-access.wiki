@@ -1,0 +1,1 @@
+Procedure to release new version of liger-data-access artifact
