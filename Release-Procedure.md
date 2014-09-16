@@ -1,6 +1,7 @@
 Procedure to release new version of liger-data-access artifact
 
 _Procedure still in testing/learning_
+
 1. Checkout 'master' branch
 1. Merge 'dev' branch into 'master'
 1. Push to GitHub
