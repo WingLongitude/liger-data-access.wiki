@@ -1,6 +1,7 @@
 Procedure to release new version of liger-data-access artifact
 
 _Procedure still in testing/learning_
+
 1. Merge 'dev' branch into 'master'
 1. Login to bintray.com and go to https://bintray.com/winglongitude/maven/liger-data-access/
 1. Click '+ New Version'
