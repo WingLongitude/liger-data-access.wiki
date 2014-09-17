@@ -5,7 +5,7 @@ _Procedure still in testing/learning_
 ## Checklist
 * Ensure everybody has committed their files targeted to be included in this release
 * Ensure database migration scripts are up-to-date (if required)
-* Ensure HISTORY.md is up-to-date with human readable information on the new release
+* Update RELEASE_NOTE.md
 
 ## Procedure
 1. Checkout 'master' branch
