@@ -24,6 +24,6 @@
  * Use test classes directly with models and DAO calls, but beware of cached results. This tests alone may lead to passing JUnit tests but failing build tests
  * When testing insert/update/delete, use [JdbcTemplate](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/jdbc/core/JdbcTemplate.html) to test against the test database directly and bypass Hibernate. This will ensure we are not testing cached values that could lead to incorrect assertions.
  * Remember that the same database will be used for all the tests.
-  * It might be a good to clear tables before insertions and after the tests, or you might get results from another test.
+  * It is best to clear tables before insertions and after the tests, or you might get results from another test.
   * Never rely on a specific value of a field filled by a sequence (`auto_id`), other tests could use the sequence making its value unpredictable.
   * In the case of tables with dependencies such as foreign keys, remember that the order of the clearing of the tables matters. Ex.: ResourceInformationModel 1..* ResourceContactModel, delete first the resource_contact table and after the resource_information
