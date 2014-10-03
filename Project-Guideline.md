@@ -23,6 +23,7 @@
 # Test
  * Use test classes directly with models and DAO calls, but beware of cached results. This tests alone may lead to passing JUnit tests but failing build tests.
  * Tests are run against an [H2](http://www.h2database.com/html/main.html) embedded(in-memory) database.
+  * The schemas are created from the scripts defined in the resource folder (e.g. [occurrence scripts](https://github.com/WingLongitude/liger-data-access/tree/master/src/main/resources/script/occurrence).
  * When testing insert/update/delete, use [JdbcTemplate](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/jdbc/core/JdbcTemplate.html) to test against the test database directly and bypass Hibernate. This will ensure we are not testing cached values that could lead to incorrect assertions.
  * Remember that the same database will be used for all the tests.
   * It is best to clear tables before insertions and after the tests, or you might get results from another test.
