@@ -21,3 +21,7 @@
  * delete method(s)
 
 # Test
+ * Use test classes directly with models and DAO calls, but beware of cached results. This tests alone may lead to passing JUnit tests but failing build tests
+ * Use jdbc template tests to avoid cached values that lead to incorrect assertions. Jdbc template tests will be similar in behavior to the build tests;
+  * On jdbc tests, remember to clear tables before insertions and after the tests, or your tests will have cached data
+  * In the case of tables with dependencies such as foreign keys, remember that the order of the clearing of the tables matters. Ex.: ResourceInformationModel 1..* ResourceContactModel, delete first the resource_contact table and after the resource_information
