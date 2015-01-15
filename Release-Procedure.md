@@ -15,6 +15,7 @@ _Procedure still in testing/learning_
 1. Click '+ New Version'
 1. From command-line in 'liger-data-access' root:
 ```bash
+mvn -Prelease clean install
 mvn release:prepare
 mvn release:perform
 ```
