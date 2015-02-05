@@ -4,7 +4,7 @@ This is ` liger-data-access`, the data layer used by [Lontra Harvester](https://
 
 The `liger-data-access` defines the database schema, tables, sequences etc. that support persistence using relational databases (PostgreSQL).
 
-This database structure has as its goal to provide persistence layers to biodiversity related records based on the Dwc-A [Darwin Core Archive](http://rs.tdwg.org/dwc/). The Dwc-A is a set of records (occurrence or checklists), metadata([Ecological Metadata File(EML)] https://knb.ecoinformatics.org/#external//emlparser/docs/index.html)) or other complementary data related packed in a `.zip` file.
+This database structure has as its goal to provide persistence layers to biodiversity related records based on the Dwc-A [Darwin Core Archive](http://rs.tdwg.org/dwc/). The Dwc-A is a set of records (occurrence or checklists), metadata( [Ecological Metadata File (EML)]( https://knb.ecoinformatics.org/#external//emlparser/docs/index.html) ) or other complementary data related packed in a `.zip` file.
 
 Basically, these are the most important entities to be persisted:
 
