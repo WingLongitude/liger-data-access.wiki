@@ -5,7 +5,7 @@ To be able to keep track from database changes through time and ease the migrati
 
 In addition, one is required to manually reflect changes on the database scripts under 
 
-```src/main/resources/scripts/occurrence```
+**src/main/resources/scripts/occurrence**
 
 ##Liquibase ChangeLog scripts:
 
