@@ -23,8 +23,10 @@ Real example:
  
 ## Buffer schema
 
-To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: publicChangeLogFile.xml and bufferChangeLogFile.xml. 
+To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: **publicChangeLogFile.xml** and **bufferChangeLogFile.xml**. 
 
-In order to generate and update each one separetly, it is required that you use the `--defaultSchemaName buffer` paramenter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
+In order to generate and update each one separetly, it is required that you use the 
+`--defaultSchemaName buffer` 
+paramenter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
 
 More information in [Liquibase's official site](http://www.liquibase.org).
