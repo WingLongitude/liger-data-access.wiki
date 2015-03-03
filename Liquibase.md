@@ -21,4 +21,10 @@ Real example:
 
 ```liquibase --driver=org.postgresql.Driver --classpath="/opt/liquibase/lib/postgresql-9.2-1004-jdbc4.jar" --url="jdbc:postgresql://localhost:5433/dataportal" --changeLogFile=./publicChangeLogFile.xml --username=postgres --password=password update```
  
+## Buffer schema
+
+To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: publicChangeLogFile.xml and bufferChangeLogFile.xml. 
+
+In order to generate and update each one separetly, it is required that you use the `--defaultSchemaName buffer` paramenter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
+
 More information in [Liquibase's official site](http://www.liquibase.org).
