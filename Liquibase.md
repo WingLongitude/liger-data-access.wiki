@@ -1,7 +1,7 @@
 Liquibase
 ===========================
 
-To be able to keep track from database changes through time and ease the migration processes, we started using Liquibase.
+To be able to keep track from database changes through time and ease the migration processes, we started using [Liquibase](http://www.liquibase.org/download/).
 
 In addition, one is required to manually reflect changes on the database scripts under 
 
@@ -21,4 +21,4 @@ Real example:
 
 ```liquibase --driver=org.postgresql.Driver --classpath="/opt/liquibase/lib/postgresql-9.2-1004-jdbc4.jar" --url="jdbc:postgresql://localhost:5433/dataportal" --changeLogFile=./publicChangeLogFile.xml --username=postgres --password=password update```
  
-More information in [Liquibase's official site] (htts://www.liquibase.org).
+More information in [Liquibase's official site](http://www.liquibase.org).
