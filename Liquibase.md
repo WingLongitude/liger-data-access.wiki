@@ -15,7 +15,7 @@ In addition, one is required to manually reflect changes on the database scripts
 
 To start managing an existing database with Liquibase, there are some strategies. We chose to simply generate an initial changeLogFile that describes the current state of the database, related to the moment it will start being managed by Liquibase.
 
-You can do this, you should use liquibase command line tool, with the **generateChangeLog** parameter, for example:
+To do this, you should use liquibase command line tool, with the **generateChangeLog** parameter, for example:
 
 ```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} **generateChangeLog**```
 
