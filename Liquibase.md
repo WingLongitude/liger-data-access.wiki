@@ -11,7 +11,7 @@ In addition, one is required to manually reflect changes on the database scripts
 
 ```You'll find the scripts in /src/main/resources/scripts/liquibase```
 
-##Starting Liquibase on you already existingdatabase
+##Starting Liquibase on an already existingdatabase
 
 To start managing an existing database with Liquibase, there are some strategies. We chose to simply generate an initial changeLogFile that describes this current state of the database related to the first moment it will be managed by Liquibase.
 
