@@ -11,11 +11,21 @@ In addition, one is required to manually reflect changes on the database scripts
 
 ```You'll find the scripts in /src/main/resources/scripts/liquibase```
 
+##Starting Liquibase on you already existingdatabase
+
+To start managing an existing database with Liquibase, there are some strategies. We chose to simply generate an initial changeLogFile that describes this current state of the database related to the first moment it will be managed by Liquibase.
+
+You can do this, you should use liquibase command line tool, with the **generateChangeLog** parameter, for example:
+
+```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} **generateChangeLog**```
+
+This is going to generate an equivalent to your whole database generation .sql script, so it probably be a big file, with lots of changeSets. After this point, the next changeSets you write to the changeLogFile should reflect only the new changes added, from the previous state to the future one, which means after the first changeLogFile, the next ones will probably be smaller.
+
 ##Applying changes
 
-To apply changes added to a changeLogFile, you should use liquibase command line tool, for example:
+To apply changes added to a changeLogFile, you should use liquibase command line tool with the **update** parameter, for example:
 
-```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} update```
+```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} **update**```
 
 Real example:
 
