@@ -17,15 +17,15 @@ To start managing an existing database with Liquibase, there are some strategies
 
 To do this, you should use liquibase command line tool, with the **generateChangeLog** parameter, for example:
 
-```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} **generateChangeLog**```
+```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} generateChangeLog```
 
-This is going to generate an equivalent to your whole database generation .sql script, so it probably be a big file, with lots of changeSets. After this point, the next changeSets you write to the changeLogFile should reflect only the new changes added, from the previous state to the future one, which means after the first changeLogFile, the next ones will probably be smaller.
+This is going to generate a changeLogFile that should be equivalent to your whole database generation .sql script, so it probably be a big file, with lots of changeSets. After this point, the next changeSets you write to the changeLogFile should reflect only the new changes added, from the previous state to the next one. This means that after the first changeLogFile, the next ones will probably be smaller.
 
 ##Applying changes
 
 To apply changes added to a changeLogFile, you should use liquibase command line tool with the **update** parameter, for example:
 
-```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} **update**```
+```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} update```
 
 Real example:
 
