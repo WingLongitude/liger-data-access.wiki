@@ -11,7 +11,7 @@ You'll find the liquibase scripts in `/src/main/resources/scripts/liquibase`.
 In order to start using liquibase, we need to define a fixed version of the database schema that will be used as a reference schema. From this starting point, we get the current version of the schema by applying all changes from the `changeLogFile-master.xml`.
 
 ### Using SQL script
-You can set the starting point of the database schema using a SQL script.
+You can set the starting point of the database schema using a SQL script as currently done in `changeLogFile-initial.xml`.
 
 ### Using 'generateChangeLog'
 It is also possible to us liquibase command line tool, with the **generateChangeLog** parameter, for example:
@@ -28,14 +28,14 @@ To apply changes added to a changeLogFile, you should use liquibase command line
 
 Real example:
 
-```liquibase --driver=org.postgresql.Driver --classpath="/opt/liquibase/lib/postgresql-9.2-1004-jdbc4.jar" --url="jdbc:postgresql://localhost:5433/dataportal" --changeLogFile=./publicChangeLogFile.xml --username=postgres --password=password update```
+```liquibase --driver=org.postgresql.Driver --classpath="/opt/liquibase/lib/postgresql-9.2-1004-jdbc4.jar" --url="jdbc:postgresql://localhost:5433/dataportal" --changeLogFile=./publicChangeLogFile-master.xml --username=postgres --password=password update```
  
 ## Buffer schema
 
 To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: **publicChangeLogFile.xml** and **bufferChangeLogFile.xml**. 
 
-In order to generate and update each one separetly, it is required that you use the 
-`--defaultSchemaName buffer` 
-paramenter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
+In order to generate and update each one separately, it is required that you use the 
+`--defaultSchemaName=buffer` and `--contexts=buffer`
+parameter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
 
 More information in [Liquibase's official site](http://www.liquibase.org).
