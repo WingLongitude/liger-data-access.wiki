@@ -32,7 +32,7 @@ Real example:
  
 ## Buffer schema
 
-To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: **publicChangeLogFile.xml** and **bufferChangeLogFile.xml**. 
+To provide support for both buffer and public schemas, we've chosen to manage two different changeLogFiles, one for each: **publicChangeLogFile-master.xml** and **bufferChangeLogFile-master.xml**. 
 
 In order to generate and update each one separately, it is required that you use the 
 `--defaultSchemaName=buffer` and `--contexts=buffer`
