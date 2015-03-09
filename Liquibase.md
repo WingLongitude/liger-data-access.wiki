@@ -39,3 +39,8 @@ In order to generate and update each one separately, it is required that you use
 parameter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
 
 More information in [Liquibase's official site](http://www.liquibase.org).
+
+## Help
+
+### Mark changes log as 'ran'
+The option `changelogSync` from the command line allows to tell liquibase to set all change sets as 'ran' in order to not apply changes that were already applied (e.g. applied by hand).
