@@ -1,21 +1,20 @@
 Liquibase
 ===========================
 
-To be able to keep track from database changes through time and ease the migration processes, we started using [Liquibase](http://www.liquibase.org/download/).
-
-In addition, one is required to manually reflect changes on the database scripts under 
-
-**src/main/resources/scripts/occurrence**
+To be able to keep track from database changes through time and ease the migration processes, we are using [Liquibase](http://www.liquibase.org/download/).
 
 ##Liquibase ChangeLog scripts:
 
-```You'll find the liquibase scripts in /src/main/resources/scripts/liquibase```
+You'll find the liquibase scripts in `/src/main/resources/scripts/liquibase`.
 
-##Starting Liquibase on an already existing database
+##Liquibase starting point
+In order to start using liquibase, we need to define a fixed version of the database schema that will be used as a reference schema. From this starting point, we get the current version of the schema by applying all changes from the `changeLogFile-master.xml`.
 
-To start managing an existing database with Liquibase, there are some strategies. We chose to simply generate an initial changeLogFile that describes the current state of the whole database, related to the moment it will start being managed by Liquibase.
+### Using SQL script
+You can set the starting point of the database schema using a SQL script.
 
-To do this, you should use liquibase command line tool, with the **generateChangeLog** parameter, for example:
+### Using 'generateChangeLog'
+It is also possible to us liquibase command line tool, with the **generateChangeLog** parameter, for example:
 
 ```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} generateChangeLog```
 
