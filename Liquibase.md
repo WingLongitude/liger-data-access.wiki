@@ -13,12 +13,12 @@ In order to start using liquibase, we need to define a fixed version of the data
 ### Using SQL script
 You can set the starting point of the database schema using a SQL script as currently done in `changeLogFile-initial.xml`.
 
-### Using 'generateChangeLog'
-It is also possible to us liquibase command line tool, with the **generateChangeLog** parameter, for example:
+### Using 'generateChangeLog' to create the changeLogFiles
+It is possible to us liquibase command line tool, with the **generateChangeLog** parameter, to generate a picture of the current state of the database, for example:
 
 ```liquibase --driver={DRIVER} --classpath="/{pathToJar}/{JAR.jar}" --url="jdbc:postgresql://{ADDRESS}:{PORT}/{DATABASE}" --changeLogFile={pathToLogFile} --username={USERNAME} --password={PASSWORD} generateChangeLog```
 
-This is going to generate a changeLogFile that should be equivalent to your whole database generation .sql script, so it probably be a big file, with lots of changeSets. After this point, the next changeSets you write to the changeLogFile should reflect only the new changes added, from the previous state to the next one. This means that after the first changeLogFile, the next ones will probably be smaller.
+This is going to generate a changeLogFile that should be equivalent to your whole database generation .sql script. So, it will probably be a big file, with lots of changeSets. After this point, the next changeSets you write to the changeLogFile should reflect only the new changes added, from the previous state to the next one. This means that after the first changeLogFile, the next changeLog files will probably be smaller.
 
 ##Applying changes
 
@@ -38,9 +38,8 @@ In order to generate and update each one separately, it is required that you use
 `--defaultSchemaName=buffer` and `--contexts=buffer`
 parameter in the liquibase command line tool, when you want to execute operations on the buffer schema. The parameter is not required for public schema, the default one.
 
-More information in [Liquibase's official site](http://www.liquibase.org).
+### Mark logChanges as 'ran'
+The option `changelogSync` from the command line allows to tell liquibase to set all change sets as 'ran' in order to not apply changes that were already applied (e.g. applied by hand).
 
 ## Help
-
-### Mark changes log as 'ran'
-The option `changelogSync` from the command line allows to tell liquibase to set all change sets as 'ran' in order to not apply changes that were already applied (e.g. applied by hand).
+More information in [Liquibase's official site](http://www.liquibase.org).
