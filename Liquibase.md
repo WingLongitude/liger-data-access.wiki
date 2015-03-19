@@ -1,7 +1,7 @@
 Liquibase
 ===========================
 
-To be able to keep track from database changes through time and ease the migration processes, we are using [Liquibase](http://www.liquibase.org/download/).
+To be able to keep track of the database changes through time and ease the migration processes, we are using [Liquibase](http://www.liquibase.org/download/).
 
 ##Liquibase ChangeLog scripts:
 
