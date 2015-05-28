@@ -1,5 +1,7 @@
 In order to persist data, we are using PostgreSQL.
 
+The user name we are using in the examples below is "dbadmin", but feel free to user any user name you prefer, as long as you remember to substitute properly wherever it appears in the next steps.
+
 Basic Ubuntu based distro recommended installation:
 
 -    ``sudo aptitude install postgresql-9.3``
