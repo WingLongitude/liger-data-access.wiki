@@ -1,3 +1,5 @@
+## PostgreSQL
+
 In order to persist data, we are using PostgreSQL.
 
 The user name we are using in the examples below is "dbadmin", but feel free to user any user name you prefer, as long as you remember to substitute properly wherever it appears in the next steps.
@@ -23,3 +25,11 @@ Save it, close it and restart postgres:
 ``sudo service postgresql restart``
 
 Now you should be able to have the user dbadmin access the dataportal user through liquibase, directly with jdbc or using psql command line tool.
+
+## PostGIS
+
+In order to process geospatial data, we use the postgis library.
+
+Basic Ubuntu based distro recommended installation:
+
+-    ``sudo aptitude install postgis``
