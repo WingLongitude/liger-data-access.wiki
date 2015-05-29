@@ -12,7 +12,7 @@ Basic Ubuntu based distro recommended installation:
 
 On the postgres command line tool:
 -    ``create database dataportal;``
--    ``create user dbadmin password 'YOURPASSWORD';``
+-    ``create user dbadmin with superuser password 'YOURPASSWORD';``
 -    ``grant all privileges on database dataportal to dbadmin;``
 -    ``\q``
 
