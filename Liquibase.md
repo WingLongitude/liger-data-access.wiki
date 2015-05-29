@@ -7,6 +7,8 @@ To be able to keep track of the database changes through time and ease the migra
 
 You'll find the liquibase scripts in `/src/main/resources/scripts/liquibase`.
 
+-    **Before continuing, be shure to have already set up a [postgres environment](https://github.com/WingLongitude/liger-data-access/wiki/PostgreSQL-Setup).**
+
 ##Liquibase starting point
 In order to start using liquibase, we need to define a fixed version of the database schema that will be used as a reference schema. From this starting point, we get the current version of the schema by applying all changes from the **bufferChangeLogFile-master.xml** and **publicChangeLogFile-master.xml**.
 
