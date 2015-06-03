@@ -7,6 +7,8 @@ _Procedure still in testing/learning_
 * Ensure database migration scripts are up-to-date (if required)
 * Update RELEASE_NOTE.md
 * Make sure you can push to GitHub [without entering your password](https://help.github.com/articles/set-up-git/#next-steps-authenticating-with-github-from-git).
+* Set up a SSH key for [remote access to/from github](https://help.github.com/articles/generating-ssh-keys/)
+* Have an account on Bintray.com, be associated to the WingLongitude repository, and verify your github account on Bintray.
 
 ## Procedure
 1. Checkout 'master' branch
