@@ -6,6 +6,7 @@ _Procedure still in testing/learning_
 * Ensure everybody has committed their files targeted to be included in this release
 * Ensure database migration scripts are up-to-date (if required)
 * Update RELEASE_NOTE.md
+* Make sure you can push to GitHub [without entering your password](https://help.github.com/articles/set-up-git/#next-steps-authenticating-with-github-from-git).
 
 ## Procedure
 1. Checkout 'master' branch
