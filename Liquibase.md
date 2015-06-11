@@ -12,6 +12,8 @@ You'll find the liquibase scripts in `/src/main/resources/scripts/liquibase`.
 ##Liquibase starting point
 In order to start using liquibase, we need to define a fixed version of the database schema that will be used as a reference schema. From this starting point, we get the current version of the schema by applying all changes from the **bufferChangeLogFile-master.xml** and **publicChangeLogFile-master.xml**.
 
+-    **Please notice that the order you execute the scripts is relevant. For instance, buffer schema makes reference to public schema tables, therefore you must execute the scripts to build the public schema before trying to build the buffer schema.**
+
 ### Using SQL script
 You can set the starting point of the database schema using a SQL script as currently done in `changeLogFile-initial.xml`.
 
