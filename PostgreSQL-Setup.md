@@ -29,10 +29,6 @@ GRANT ALL PRIVILEGES ON DATABASE dataportal TO dbadmin;
 ```
 
 
-Save it, close it and restart postgres:
-
-``sudo service postgresql restart``
-
 Now you should be able to have the user dbadmin access the dataportal user through liquibase, directly with jdbc or using psql command line tool.
 
 ## PostGIS
@@ -59,12 +55,16 @@ Example for 127.0.0.1 :
 # IPv4 local connections:
 host    all             all             127.0.0.1/32            md5
 ```
-says to accept TCP/IP connections from 127.0.0.1 from all users, on all databases using username/password (md5 encrypted).
+says to accept TCP/IP connections from 127.0.0.1 for all users, on all databases using username/password (md5 encrypted).
 
+Example for local :
 ```
 local   dataportal      dbadmin         trust
 ```
 says to accept local connections from dbadmin, on dataportal database using no password. Useful to use with psql tool.
+
+Save the save, and restart postgres:
+``sudo service postgresql restart``
 
 Do not forget that
  > The first record with a matching connection type, client address, requested database, and user name is used to perform authentication. There is no "fall-through" or "backup": if one record is chosen and the authentication fails, subsequent records are not considered. If no record matches, access is denied.
