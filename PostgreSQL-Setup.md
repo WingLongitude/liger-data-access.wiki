@@ -68,7 +68,7 @@ local   dataportal      dbadmin         trust
 ```
 says to accept local connections from dbadmin, on dataportal database using no password. Useful to use with psql tool.
 
-Save the save, and restart postgres:
+Save and restart postgres:
 ``sudo service postgresql restart``
 
 Do not forget that
