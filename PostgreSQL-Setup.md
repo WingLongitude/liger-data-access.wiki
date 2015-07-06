@@ -82,3 +82,11 @@ Create geospatial columns in the database structure:
 ```bash
 psql -d dataportal -W -f create_geospatial_columns.sql
 ```
+
+### Users
+It's a good idea to create a read-only user for the Explorer:
+```bash
+wget https://github.com/WingLongitude/liger-data-access/blob/master/src/main/resources/script/occurrence/users_grants.sql
+sudo su postgres
+psql -d dataportal -W -f users_grants.sql
+```
