@@ -28,9 +28,6 @@ GRANT ALL PRIVILEGES ON DATABASE dataportal TO dbadmin;
 \q
 ```
 
-Edit the > /etc/postgresql/9.3/main/pg_hba.conf > file adding the following line, to allow your dbadmin user access to the database:
-
-``local   dataportal      dbadmin         trust``
 
 Save it, close it and restart postgres:
 
@@ -55,7 +52,7 @@ psql -d dataportal -c "CREATE EXTENSION hstore;"
 ```
 
 ## Allow connections
-Adjust PostgreSQL [pg_hba.conf](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) file to reflect your setup (> /etc/postgresql/9.3/main/pg_hba.conf >). The content of the file will vary depending on the location of the web application and the database. Don't forget that JDBC connects using TCP/IP so your file must have a line to accept those.
+Adjust PostgreSQL [pg_hba.conf](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) file to reflect your setup (on Ubuntu `/etc/postgresql/9.3/main/pg_hba.conf`). The content of the file will vary depending on the location of the web application and the database. Don't forget that JDBC connects using TCP/IP so your file must have a line to accept those.
 
 Example for 127.0.0.1 :
 ```
@@ -63,6 +60,11 @@ Example for 127.0.0.1 :
 host    all             all             127.0.0.1/32            md5
 ```
 says to accept TCP/IP connections from 127.0.0.1 from all users, on all databases using username/password (md5 encrypted).
+
+```
+local   dataportal      dbadmin         trust
+```
+says to accept local connections from dbadmin, on dataportal database using no password. Useful to use with psql tool.
 
 Do not forget that
  > The first record with a matching connection type, client address, requested database, and user name is used to perform authentication. There is no "fall-through" or "backup": if one record is chosen and the authentication fails, subsequent records are not considered. If no record matches, access is denied.
