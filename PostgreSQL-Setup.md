@@ -1,18 +1,17 @@
 ## PostgreSQL
 
-In order to persist data, we are using PostgreSQL.
-
 Tested with PostgreSQL 9.1/9.3 and PostGIS 2.1.
 
 ## Installation
 
 Basic Ubuntu based distro recommended installation:
 
--    ``sudo aptitude install postgresql-9.3``
--    ``sudo su - postgres``
--    ``psql``
+```bash
+sudo aptitude install postgresql-9.3
+```
 or see instruction for your distribution [here](http://www.postgresql.org/download/)
 
+## Create user and database
 The user name we are using in the examples below is "dbadmin", but feel free to user any user name you prefer, as long as you remember to substitute properly wherever it appears in the next steps.
 On the postgres command line tool:
 -    ``create database dataportal;``
