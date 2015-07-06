@@ -68,3 +68,6 @@ Save the save, and restart postgres:
 
 Do not forget that
  > The first record with a matching connection type, client address, requested database, and user name is used to perform authentication. There is no "fall-through" or "backup": if one record is chosen and the authentication fails, subsequent records are not considered. If no record matches, access is denied.
+
+## Create database structure
+The easiest way to create the database structure is to run liquibase using their command line tool or to apply migration through the [lontra-harvester-cli](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage).
