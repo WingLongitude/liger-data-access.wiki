@@ -37,7 +37,14 @@ In order to process geospatial data, we use the postgis library.
 
 Basic Ubuntu based distro recommended installation:
 
--    ``sudo aptitude install postgis``
+```bash
+sudo aptitude install postgis
+```
+or
+```bash
+sudo add-apt-repository ppa:ubuntugis/ppa
+sudo apt-get install postgresql-9.3-postgis-2.1
+```
 
 ## PostgreSQL Extensions
 Enable PostGIS and hstore extensions on the database:
