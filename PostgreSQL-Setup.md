@@ -76,3 +76,9 @@ Do not forget that
 
 ## Create database structure
 The easiest way to create the database structure is to apply a database migration through the [lontra-harvester-cli](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage). It is also possible to use Liquibase [directly](https://github.com/WingLongitude/liger-data-access/wiki/Liquibase).
+
+In order to keep everything simple specially testing, we decided not to include geospatial columns in Liquibase managed structure. The downside of this choice is that those columns need to be created manually.
+Create geospatial columns in the database structure:
+```bash
+psql -d dataportal -W -f create_geospatial_columns.sql
+```
