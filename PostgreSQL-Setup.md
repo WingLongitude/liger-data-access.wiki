@@ -13,11 +13,20 @@ or see instruction for your distribution [here](http://www.postgresql.org/downlo
 
 ## Create user and database
 The user name we are using in the examples below is "dbadmin", but feel free to user any user name you prefer, as long as you remember to substitute properly wherever it appears in the next steps.
-On the postgres command line tool:
--    ``create database dataportal;``
--    ``create user dbadmin with superuser password 'YOURPASSWORD';``
--    ``grant all privileges on database dataportal to dbadmin;``
--    ``\q``
+
+Switch system user to postgres
+```bash
+sudo su postgres
+```
+
+Enter psql tool
+```bash
+psql
+CREATE USER dbadmin WITH PASSWORD 'YOURPASSWORD';
+CREATE DATABASE dataportal;
+GRANT ALL PRIVILEGES ON DATABASE dataportal TO dbadmin;
+\q
+```
 
 Edit the > /etc/postgresql/9.3/main/pg_hba.conf > file adding the following line, to allow your dbadmin user access to the database:
 
