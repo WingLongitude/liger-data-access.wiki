@@ -45,3 +45,11 @@ In order to process geospatial data, we use the postgis library.
 Basic Ubuntu based distro recommended installation:
 
 -    ``sudo aptitude install postgis``
+
+## PostgreSQL Extensions
+Enable PostGIS and hstore extensions on the database:
+```bash
+sudo su postgres
+psql -d dataportal -c "CREATE EXTENSION postgis;"
+psql -d dataportal -c "CREATE EXTENSION hstore;"
+```
