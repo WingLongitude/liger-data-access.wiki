@@ -28,12 +28,9 @@ GRANT ALL PRIVILEGES ON DATABASE dataportal TO dbadmin;
 \q
 ```
 
-
-Now you should be able to have the user dbadmin access the dataportal user through liquibase, directly with jdbc or using psql command line tool.
-
 ## PostGIS
 
-In order to process geospatial data, we use the postgis library.
+In order to handlegeospatial data, we use the PostGIS library.
 
 Basic Ubuntu based distro recommended installation:
 
@@ -45,6 +42,7 @@ or
 sudo add-apt-repository ppa:ubuntugis/ppa
 sudo apt-get install postgresql-9.3-postgis-2.1
 ```
+See instruction for other distributions [here](http://postgis.net/install).
 
 ## PostgreSQL Extensions
 Enable PostGIS and hstore extensions on the database:
