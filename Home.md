@@ -15,8 +15,7 @@ Basically, these are the most important entities to be persisted:
 * Occurrence Raw: Information extracted in its `pure form` directly from the Dwc-A occurrence.txt records;
 * Occurrence: Information processed and treated of some of the fields in the occurrence raw, as well as some complementary information;
 
-Liger-data-access provides all scripts, DAO Objects, methods and classes required to perform operations on the data layer.
-[Database-Structure](wiki/Database-Structure)
+Liger-data-access provides all scripts, DAO Objects, methods and classes required to perform operations on the data layer. More information on the [database structure](wiki/Database-Structure).
 
 ## Dependencies
 
