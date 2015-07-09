@@ -1,6 +1,6 @@
 #Liger-data-access
 
-This is ` liger-data-access`, the data layer used by [Lontra Harvester](https://github.com/WingLongitude/lontra-harvester), [Canadensys](data.canadensys.net) and [SiBBr](http://gbif.sibbr.gov.br) data explorers.
+Data layer used by [Lontra Harvester](https://github.com/WingLongitude/lontra-harvester), [Canadensys](data.canadensys.net) and [SiBBr](http://gbif.sibbr.gov.br) data explorers.
 
 The `liger-data-access` defines the database schema, tables, sequences etc. that support persistence using relational databases (PostgreSQL).
 
@@ -9,13 +9,14 @@ This database structure has as its goal to provide persistence layers to biodive
 Basically, these are the most important entities to be persisted:
 
 * Publisher: Information about an institution that publishes biodiversity data grouped in `datasets`;
-* Dwca Resource: An online available resource that possesses a dataset of records and metadata in the Dwc-A format;
+* Dwc-A Resource: An online available resource that possesses a dataset of records and metadata in the Dwc-A format;
 * Resource Metadata: Metadata described in the EML file of the Dwc;
 * Contact: Contact information related to publisher and resource information;
 * Occurrence Raw: Information extracted in its `pure form` directly from the Dwc-A occurrence.txt records;
 * Occurrence: Information processed and treated of some of the fields in the occurrence raw, as well as some complementary information;
 
 Liger-data-access provides all scripts, DAO Objects, methods and classes required to perform operations on the data layer.
+[Database-Structure](wiki/Database-Structure)
 
 ## Dependencies
 
