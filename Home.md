@@ -16,15 +16,3 @@ Basically, these are the most important entities to be persisted:
 * Occurrence: Information processed and treated of some of the fields in the occurrence raw, as well as some complementary information;
 
 Liger-data-access provides all scripts, DAO Objects, methods and classes required to perform operations on the data layer. More information on the [database structure](wiki/Database-Structure).
-
-## Dependencies
-
-* [Hibernate](http://hibernate.org) 4.3.7 Final
-* [Spring](https://spring.io/) 4.0.9 RELEASE
-* Jackson (jackson.codehaus.org/) 2.2.3
-* [H2](http://www.h2database.com/) 1.3.176
-* [Dwca-reader](https://github.com/gbif/dwca-reader) 1.18
-* [Canadensys-core](https://github.com/Canadensys/canadensys-core) 1.8
-* [JUnit](http://junit.org/) 4.11
-* [PostgreSQL](https://www.postgresql.org/) 9.1+
-* [Elastic search](http://www.elasticsearch.org/) 0.90.12
