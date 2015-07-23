@@ -15,7 +15,7 @@ _Procedure still in testing/learning_
 1. Merge 'dev' branch into 'master'
 1. Push to GitHub
 1. Login to bintray.com and go to https://bintray.com/winglongitude/maven/liger-data-access/
-1. Click '+ New Version'
+1. Click '+ New Version' and fill the information
 1. From command-line in 'liger-data-access' root:
 ```bash
 mvn -Prelease clean install
