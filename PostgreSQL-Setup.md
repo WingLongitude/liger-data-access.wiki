@@ -81,7 +81,7 @@ The easiest way to create the database structure is to apply a database migratio
 In order to keep everything simple specially testing, we decided not to include geospatial columns in Liquibase managed structure. The downside of this choice is that those columns need to be created manually.
 Create geospatial columns in the database structure:
 ```bash
-wget https://github.com/WingLongitude/liger-data-access/blob/master/src/main/resources/script/occurrence/create_geospatial_columns.sql
+wget https://raw.githubusercontent.com/WingLongitude/liger-data-access/master/src/main/resources/script/occurrence/create_geospatial_columns.sql
 sudo su postgres
 psql -d dataportal -W -f create_geospatial_columns.sql
 exit
@@ -90,7 +90,7 @@ exit
 ### Users
 It's a good idea to create a read-only user for the Explorer:
 ```bash
-wget https://github.com/WingLongitude/liger-data-access/blob/master/src/main/resources/script/occurrence/users_grants.sql
+wget https://raw.githubusercontent.com/WingLongitude/liger-data-access/master/src/main/resources/script/occurrence/users_grants.sql
 sudo su postgres
 psql -d dataportal -W -f users_grants.sql
 exit
