@@ -88,7 +88,7 @@ exit
 ```
 
 ### Users
-It's a good idea to create a read-only user for the Explorer:
+It's a good idea to create a read-only user for the [Explorer](https://github.com/WingLongitude/explorer):
 ```bash
 wget https://raw.githubusercontent.com/WingLongitude/liger-data-access/master/src/main/resources/script/occurrence/users_grants.sql
 sudo su postgres
