@@ -2,6 +2,14 @@ Procedure to release new version of liger-data-access artifact
 
 _Procedure still in testing/learning_
 
+You must have your Bintray API key in your Maven `settings.xml ` file:
+```
+<server>
+    <id>bintray-winglongitude-maven</id>
+    <username>youruser</username>
+    <password>**********</password>
+</server>
+```
 ## Checklist
 * Ensure everybody has committed their files targeted to be included in this release
 * Ensure database migration scripts are up-to-date (if required)
@@ -22,7 +30,6 @@ mvn -Prelease clean install
 mvn release:prepare
 mvn release:perform
 ```
-Then, you must 'promote' artifacts on [bintray.com](https://bintray.com/winglongitude/maven/liger-data-access/) to make them public.
 
 ## Prepare for next development iteration
 The Maven release-plugin will update the version in the `pom.xml` file on 'master'. We need to merge it back to our 'dev' branch.
