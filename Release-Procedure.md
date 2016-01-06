@@ -10,6 +10,8 @@ You must have your Bintray API key in your Maven `settings.xml ` file:
     <password>**********</password>
 </server>
 ```
+For more information see [Bintray documentation](https://bintray.com/version/buildSettings?versionPath=%2Fwinglongitude%2Fmaven%2Fliger-data-access%2F2.16.1)
+
 ## Checklist
 * Ensure everybody has committed their files targeted to be included in this release
 * Ensure database migration scripts are up-to-date (if required)
