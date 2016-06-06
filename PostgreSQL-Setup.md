@@ -45,6 +45,7 @@ sudo apt-get install postgresql-9.3-postgis-2.1
 See instruction for other distributions [here](http://postgis.net/install).
 
 ## PostgreSQL Extensions
+You may need to install `postgresql-9.3-postgis-scripts` and `postgresql-contrib-9.3` or distribution equivalents to execute the commands below.  
 Enable PostGIS and hstore extensions on the database:
 ```bash
 sudo su postgres
